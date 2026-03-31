@@ -1,0 +1,324 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>ProjectEdit</class>
+ <widget class="DialogBase" name="ProjectEdit">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>340</width>
+    <height>265</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>ProjectEdit</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true"/>
+  </property>
+  <layout class="QGridLayout" name="gridLayout">
+   <property name="leftMargin">
+    <number>0</number>
+   </property>
+   <property name="topMargin">
+    <number>0</number>
+   </property>
+   <property name="rightMargin">
+    <number>0</number>
+   </property>
+   <property name="bottomMargin">
+    <number>0</number>
+   </property>
+   <property name="spacing">
+    <number>0</number>
+   </property>
+   <item row="0" column="0">
+    <widget class="QWidget" name="MainWindow" native="true">
+     <property name="styleSheet">
+      <string notr="true">#MainWindow
+{
+	border-image: url(:/BG/image/BG/BG_Dialog4.png);
+	background-color:rgba(186, 186, 186, 30);
+}
+
+QLabel
+{
+	font: 12pt &quot;微软雅黑&quot;;
+	color:white;	
+}
+
+QLineEdit
+{
+	color:white;
+	padding-left:5px;
+	border-image: url(:/Widget/image/Widget/LineEdit4_BG.png);
+	font-size:20px;
+    font-family:Source Han Sans CN;
+    font-weight:bold;
+}
+
+QPushButton
+{
+	border-image: url(:/Widget/image/Widget/Button_BG2.png);
+	color:white;
+}
+
+QPushButton:pressed
+{
+	border-image: url(:/Widget/image/Widget/Button_BG2_Clicked.png);
+	color:white;
+}
+
+QComboBox
+{
+ 	color:rgb(76, 184, 255);
+    font-family:Source Han Sans CN;
+    font-weight:bold;
+	font-size:20px;
+	padding-left:5px;
+	border-image: url(:/Widget/image/Widget/LineEdit4_BG.png);
+}
+
+QComboBox::drop-down 
+{
+	min-width:40px;
+	border-image: url(:/Widget/image/Widget/ComBobox_Down.png);
+}
+
+QComboBox::drop-down:hover 
+{
+	min-width:40px;
+	border-image: url(:/Widget/image/Widget/ComBobox_Down_Hover.png);
+}
+
+QComboBox::drop-down:pressed 
+{
+	min-width:40px;
+	border-image: url(:/Widget/image/Widget/ComBobox_Down__Clicked.png);
+}
+
+QComboBox QAbstractItemView 
+{
+    color:white;
+    outline: 0px solid gray;   /* 选定项的虚框 */
+    background-color:rgba(47, 125, 184, 180);
+    selection-background-color: orange;   /* 整个下拉窗体被选中项的背景色 */
+}</string>
+     </property>
+     <widget class="QPushButton" name="btn_Save">
+      <property name="geometry">
+       <rect>
+        <x>120</x>
+        <y>214</y>
+        <width>93</width>
+        <height>41</height>
+       </rect>
+      </property>
+      <property name="minimumSize">
+       <size>
+        <width>70</width>
+        <height>35</height>
+       </size>
+      </property>
+      <property name="text">
+       <string>确定</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_3">
+      <property name="geometry">
+       <rect>
+        <x>20</x>
+        <y>90</y>
+        <width>41</width>
+        <height>35</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>描述</string>
+      </property>
+     </widget>
+     <widget class="QComboBox" name="cbx_UserManage">
+      <property name="geometry">
+       <rect>
+        <x>110</x>
+        <y>130</y>
+        <width>200</width>
+        <height>35</height>
+       </rect>
+      </property>
+      <property name="maximumSize">
+       <size>
+        <width>200</width>
+        <height>16777215</height>
+       </size>
+      </property>
+     </widget>
+     <widget class="QLineEdit" name="le_ProjectName">
+      <property name="geometry">
+       <rect>
+        <x>110</x>
+        <y>50</y>
+        <width>200</width>
+        <height>35</height>
+       </rect>
+      </property>
+      <property name="maximumSize">
+       <size>
+        <width>200</width>
+        <height>16777215</height>
+       </size>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_2">
+      <property name="geometry">
+       <rect>
+        <x>20</x>
+        <y>50</y>
+        <width>41</width>
+        <height>35</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>项目</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_4">
+      <property name="geometry">
+       <rect>
+        <x>20</x>
+        <y>130</y>
+        <width>41</width>
+        <height>35</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>负责人</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_9">
+      <property name="geometry">
+       <rect>
+        <x>20</x>
+        <y>170</y>
+        <width>81</width>
+        <height>35</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>项目状态</string>
+      </property>
+     </widget>
+     <widget class="QComboBox" name="cbx_ProjectStatus">
+      <property name="geometry">
+       <rect>
+        <x>110</x>
+        <y>170</y>
+        <width>200</width>
+        <height>35</height>
+       </rect>
+      </property>
+      <property name="maximumSize">
+       <size>
+        <width>200</width>
+        <height>16777215</height>
+       </size>
+      </property>
+     </widget>
+     <widget class="QLineEdit" name="le_ProjenctDescription">
+      <property name="geometry">
+       <rect>
+        <x>110</x>
+        <y>90</y>
+        <width>200</width>
+        <height>35</height>
+       </rect>
+      </property>
+      <property name="maximumSize">
+       <size>
+        <width>200</width>
+        <height>16777215</height>
+       </size>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_5">
+      <property name="geometry">
+       <rect>
+        <x>120</x>
+        <y>10</y>
+        <width>111</width>
+        <height>31</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">font: 17pt &quot;华文楷体&quot;;
+color:white;</string>
+      </property>
+      <property name="text">
+       <string>项目编辑</string>
+      </property>
+      <property name="alignment">
+       <set>Qt::AlignCenter</set>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="btn_Close">
+      <property name="geometry">
+       <rect>
+        <x>310</x>
+        <y>10</y>
+        <width>30</width>
+        <height>30</height>
+       </rect>
+      </property>
+      <property name="minimumSize">
+       <size>
+        <width>30</width>
+        <height>30</height>
+       </size>
+      </property>
+      <property name="maximumSize">
+       <size>
+        <width>30</width>
+        <height>30</height>
+       </size>
+      </property>
+      <property name="focusPolicy">
+       <enum>Qt::NoFocus</enum>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">QPushButton
+{
+	border-image: url(:/Widget/image/Widget/Button_Close.png);
+}
+
+QPushButton:hover
+{
+	border-image: url(:/Widget/image/Widget/Button_Close_hover.png);
+}
+
+QPushButton:pressed
+{
+	border-image: url(:/Widget/image/Widget/Button_Close_Clicked.png);
+}</string>
+      </property>
+      <property name="text">
+       <string/>
+      </property>
+     </widget>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+ <layoutdefault spacing="6" margin="11"/>
+ <customwidgets>
+  <customwidget>
+   <class>DialogBase</class>
+   <extends>QWidget</extends>
+   <header>dialogbase.h</header>
+   <container>1</container>
+  </customwidget>
+ </customwidgets>
+ <resources>
+  <include location="ProjectManage_GUI.qrc"/>
+ </resources>
+ <connections/>
+</ui>

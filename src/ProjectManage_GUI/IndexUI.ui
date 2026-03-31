@@ -1,0 +1,731 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>IndexUI</class>
+ <widget class="QWidget" name="IndexUI">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>935</width>
+    <height>577</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>IndexUI</string>
+  </property>
+  <layout class="QGridLayout" name="gridLayout">
+   <property name="leftMargin">
+    <number>0</number>
+   </property>
+   <property name="topMargin">
+    <number>0</number>
+   </property>
+   <property name="rightMargin">
+    <number>0</number>
+   </property>
+   <property name="bottomMargin">
+    <number>0</number>
+   </property>
+   <property name="spacing">
+    <number>0</number>
+   </property>
+   <item row="0" column="0">
+    <widget class="QWidget" name="MainWindow" native="true">
+     <property name="styleSheet">
+      <string notr="true">#MainWindow
+{
+    border-image:none;
+	background-color:rgba(186, 186, 186, 30);
+}
+
+QLabel
+{
+	font: 12pt &quot;微软雅黑&quot;;
+	color:white;	
+}
+
+QLineEdit
+{
+	color:white;
+	padding-left:5px;
+	border-image: url(:/Widget/image/Widget/LineEdit4_BG.png);
+	font-size:20px;
+    font-family:Source Han Sans CN;
+    font-weight:bold;
+}
+
+QTextEdit
+{
+	color:white;
+	padding-left:5px;
+	border-image: url(:/Widget/image/Widget/LineEdit2.png);
+	font-size:20px;
+    font-family:Source Han Sans CN;
+    font-weight:bold;
+}
+
+QPushButton
+{
+	border-image: url(:/Widget/image/Widget/Button_BG2.png);
+	color:white;
+}
+
+QPushButton:pressed
+{
+	border-image: url(:/Widget/image/Widget/Button_BG2_Clicked.png);
+	color:white;
+}
+
+QComboBox
+{
+ 	color:rgb(76, 184, 255);
+    font-family:Source Han Sans CN;
+    font-weight:bold;
+	font-size:20px;
+	padding-left:5px;
+	border-image: url(:/Widget/image/Widget/LineEdit4_BG.png);
+}
+
+QComboBox::drop-down 
+{
+	min-width:40px;
+	border-image: url(:/Widget/image/Widget/ComBobox_Down.png);
+}
+
+QComboBox::drop-down:hover 
+{
+	min-width:40px;
+	border-image: url(:/Widget/image/Widget/ComBobox_Down_Hover.png);
+}
+
+QComboBox::drop-down:pressed 
+{
+	min-width:40px;
+	border-image: url(:/Widget/image/Widget/ComBobox_Down__Clicked.png);
+}
+
+QComboBox QAbstractItemView 
+{
+    color:white;
+    outline: 0px solid gray;   /* 选定项的虚框 */
+    background-color:rgba(47, 125, 184, 180);
+    selection-background-color: orange;   /* 整个下拉窗体被选中项的背景色 */
+}
+
+QCheckBox
+{
+	min-height:20px;
+	font-size:20px;
+    font-family:Source Han Sans CN;
+    font-weight:bold;
+    color:rgba(85,150,255,1);
+}
+
+QCheckBox::indicator:unchecked
+{
+	min-height:22px;
+	min-width:22px;
+	border-image: url(:/Widget/image/Widget/CheckBox_uncheck.png);
+}
+
+QCheckBox::indicator:checked
+{
+	min-height:22px;
+	min-width:22px;
+	border-image: url(:/Widget/image/Widget/CheckBox_checked.png);
+}
+
+QRadioButton
+{
+	min-height:20px;
+	font-size:20px;
+    font-family:Source Han Sans CN;
+    font-weight:bold;
+    color:rgba(85,150,255,1);
+}
+
+QRadioButton::indicator:unchecked
+{
+	min-height:22px;
+	min-width:22px;
+	border-image: url(:/Widget/image/Widget/CheckBox_uncheck.png);
+}
+
+QRadioButton::indicator:checked
+{
+	min-height:22px;
+	min-width:22px;
+	border-image: url(:/Widget/image/Widget/CheckBox_checked.png);
+}
+
+QDoubleSpinBox
+{
+	border-image: url(:/Widget/image/Widget/LineEdit4_BG.png);
+    color:white;
+	padding-left:5px;
+}
+
+QDoubleSpinBox::down-button
+{
+	min-width:25px;
+	border-image: url(:/Widget/image/Widget/spinbox_down.png);
+}
+
+QDoubleSpinBox::down-button:hover
+{
+	border-image: url(:/Widget/image/Widget/spinbox_down_clicked.png);
+}
+
+QDoubleSpinBox::down-button:pressed
+{
+	border-image: url(:/Widget/image/Widget/spinbox_down_hover.png);
+}
+
+QDoubleSpinBox::up-button
+{
+	min-width:25px;
+	border-image: url(:/Widget/image/Widget/spinbox_up.png);
+}
+
+QDoubleSpinBox::up-button:hover
+{
+	border-image: url(:/Widget/image/Widget/spinbox_up_hover.png);
+}
+
+QDoubleSpinBox::up-button:pressed
+{
+	border-image: url(:/Widget/image/Widget/spinbox_up_clicked.png);
+}
+
+QDateTimeEdit
+{
+	border-image: url(:/Widget/image/Widget/LineEdit4_BG.png);
+    color:white;
+	padding-left:5px;
+}
+
+QDateTimeEdit::down-button
+{
+	min-width:25px;
+	border-image: url(:/Widget/image/Widget/spinbox_down.png);
+}
+
+QDateTimeEdit::down-button:hover
+{
+	border-image: url(:/Widget/image/Widget/spinbox_down_clicked.png);
+}
+
+QDateTimeEdit::down-button:pressed
+{
+	border-image: url(:/Widget/image/Widget/spinbox_down_hover.png);
+}
+
+QDateTimeEdit::up-button
+{
+	min-width:25px;
+	border-image: url(:/Widget/image/Widget/spinbox_up.png);
+}
+
+QDateTimeEdit::up-button:hover
+{
+	border-image: url(:/Widget/image/Widget/spinbox_up_hover.png);
+}
+
+QDateTimeEdit::up-button:pressed
+{
+	border-image: url(:/Widget/image/Widget/spinbox_up_clicked.png);
+}
+
+QGroupBox
+{
+	font: 75 10pt &quot;微软雅黑&quot;;
+	border:none;
+	color:white;
+}
+
+QTableWidget
+{
+    color: white;
+	font: 10pt &quot;微软雅黑&quot;;
+	background-color:rgba(54,139,248,5);
+	border-radius:5px;
+	selection-background-color:lightblue;
+	    /* 设置表格行之间的颜色交替 */  
+    alternate-background-color: lightgray; /* Qt 5.12 及以上版本支持 */  
+	outline: none
+}
+
+QTableView::Item
+{
+	font: 10pt &quot;微软雅黑&quot;;
+	background-color:rgba(54,139,248,20);
+	border-radius:2px;
+	border-bottom:1px solid rgba(54,139,248,40);
+	outline: none
+}
+
+QTableView::Item:Selected
+{
+	color: white;
+	alternate-background-color:rgba(54,139,248,50);
+	background-color:rgba(54,139,248,50);
+	outline: none
+}
+
+QTableView::item:alternate 
+{ 
+	background-color: rgb(255,0,0,255);
+}
+
+QTableView QTableCornerButton::section 
+{
+      background: rgb(0, 170, 255,30);
+      border: none;
+}
+
+QHeaderView
+{
+	height:30px;
+	gridline-color:rgb(55, 173, 255,190);
+	background-color:rgb(54,139,248,84);
+	border-top-left-radius:5px;
+	border-top-right-radius:5px;
+}
+
+QHeaderView::section 
+{
+	color: white;
+	height:30px;
+	gridline-color:transparent;
+	background:transparent;
+}
+
+QScrollBar:vertical
+{   
+	max-width:5px;
+	background-color: rgba(54,139,248,100);
+
+}
+QScrollBar::handle:vertical
+{
+	width:5px;  
+    max-width:5px;
+	background-color: rgb(45, 120, 211);
+	border-radius:2px;
+}
+
+QScrollBar::add-line:vertical  
+{
+  	width:5px;height:5px;   
+	background:transparent;
+	border-radius:2px;
+}
+QScrollBar::sub-line:vertical   
+{
+    width:5px;height:5px;   
+	background:transparent;
+	border-radius:2px;
+}
+QScrollBar::add-page:vertical,QScrollBar::sub-page:vertical   
+{
+	background-color: rgb(255, 255, 255,0);
+}
+
+QScrollBar:horizontal
+{   
+	max-height:5px;
+	background-color: rgba(54,139,248,100);
+
+}
+QScrollBar::handle:horizontal
+{
+	height:5px;  
+    max-height:5px;
+	background-color: rgb(45, 120, 211);
+	border-radius:2px;
+}
+
+QScrollBar::add-line:horizontal  
+{
+  	width:5px;height:5px;   
+	background:transparent;
+	border-radius:2px;
+}
+QScrollBar::sub-line:horizontal   
+{
+    width:5px;height:5px;   
+	background:transparent;
+	border-radius:2px;
+}
+QScrollBar::add-page:horizontal,QScrollBar::sub-page:horizontal   
+{
+	background-color: rgb(255, 255, 255,0);
+}
+
+QMenu 
+{
+	background-color:rgb(89,87,87); /*整个背景*/
+	/*border: 3px solid rgb(235,110,36);/*整个菜单边缘 */
+}
+
+QMenu::item 
+{
+	font-size: 10pt;
+	color: rgb(225,225,225);  			/*字体颜色*/
+	/*border: 3px solid rgb(60,60,60);  /*item选框*/
+	/*padding:16px 16px; 				/*设置菜单项文字上下和左右的内边距，效果就是菜单中的条目左右上下有了间隔*/
+	margin:4px 12px 4px 12px;			/*设置菜单项的外边距*/
+	background-color:transparent;
+}
+
+QMenu::item:selected
+{
+	color:rgb(235,110,36);/*选中的样式*/
+}
+
+/*菜单项按下效果*/
+QMenu::item:pressed 
+{
+	/*border: 1px solid rgb(60,60,61);*/
+	color: rgb(220,80,6);
+}
+</string>
+     </property>
+     <layout class="QVBoxLayout" name="verticalLayout">
+      <item>
+       <widget class="QWidget" name="widget_Base" native="true">
+        <property name="styleSheet">
+         <string notr="true">#widget_Base
+{
+	background-color:rgba(37, 179, 255, 30);
+}</string>
+        </property>
+        <widget class="QLabel" name="lb_Name">
+         <property name="geometry">
+          <rect>
+           <x>20</x>
+           <y>20</y>
+           <width>261</width>
+           <height>21</height>
+          </rect>
+         </property>
+         <property name="text">
+          <string>林龙</string>
+         </property>
+         <property name="alignment">
+          <set>Qt::AlignCenter</set>
+         </property>
+        </widget>
+        <widget class="QLabel" name="label_9">
+         <property name="geometry">
+          <rect>
+           <x>640</x>
+           <y>20</y>
+           <width>221</width>
+           <height>31</height>
+          </rect>
+         </property>
+         <property name="text">
+          <string>当前时间</string>
+         </property>
+         <property name="alignment">
+          <set>Qt::AlignCenter</set>
+         </property>
+        </widget>
+        <widget class="QLabel" name="lb_Timer">
+         <property name="geometry">
+          <rect>
+           <x>640</x>
+           <y>70</y>
+           <width>250</width>
+           <height>31</height>
+          </rect>
+         </property>
+         <property name="text">
+          <string>2025年4月28日13:54:45</string>
+         </property>
+         <property name="alignment">
+          <set>Qt::AlignCenter</set>
+         </property>
+        </widget>
+        <widget class="QWidget" name="layoutWidget">
+         <property name="geometry">
+          <rect>
+           <x>20</x>
+           <y>70</y>
+           <width>335</width>
+           <height>101</height>
+          </rect>
+         </property>
+         <layout class="QGridLayout" name="gridLayout_4">
+          <item row="0" column="0">
+           <widget class="QLabel" name="label_2">
+            <property name="text">
+             <string>登录时间：</string>
+            </property>
+           </widget>
+          </item>
+          <item row="0" column="1">
+           <widget class="QLabel" name="label_4">
+            <property name="text">
+             <string>2025年4月28日12:41:48</string>
+            </property>
+           </widget>
+          </item>
+          <item row="1" column="0">
+           <widget class="QLabel" name="label_3">
+            <property name="text">
+             <string>登录时长：</string>
+            </property>
+           </widget>
+          </item>
+          <item row="1" column="1">
+           <layout class="QHBoxLayout" name="horizontalLayout">
+            <item>
+             <widget class="QLabel" name="lb_Hour">
+              <property name="text">
+               <string>1</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QLabel" name="label_6">
+              <property name="text">
+               <string>小时</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QLabel" name="lb_Min">
+              <property name="text">
+               <string>12</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QLabel" name="label_8">
+              <property name="text">
+               <string>分钟</string>
+              </property>
+             </widget>
+            </item>
+           </layout>
+          </item>
+         </layout>
+        </widget>
+       </widget>
+      </item>
+      <item>
+       <widget class="QWidget" name="widget_Task" native="true">
+        <property name="styleSheet">
+         <string notr="true">#widget_Task
+{
+	background-color:rgba(37, 179, 255, 30);
+}</string>
+        </property>
+        <widget class="QWidget" name="layoutWidget">
+         <property name="geometry">
+          <rect>
+           <x>20</x>
+           <y>60</y>
+           <width>861</width>
+           <height>101</height>
+          </rect>
+         </property>
+         <layout class="QGridLayout" name="gridLayout_2">
+          <item row="0" column="0">
+           <widget class="QLabel" name="label_13">
+            <property name="text">
+             <string>总任务</string>
+            </property>
+            <property name="alignment">
+             <set>Qt::AlignCenter</set>
+            </property>
+           </widget>
+          </item>
+          <item row="0" column="1">
+           <widget class="QLabel" name="label_11">
+            <property name="text">
+             <string>进行中任务</string>
+            </property>
+            <property name="alignment">
+             <set>Qt::AlignCenter</set>
+            </property>
+           </widget>
+          </item>
+          <item row="0" column="2">
+           <widget class="QLabel" name="label_15">
+            <property name="text">
+             <string>已超时</string>
+            </property>
+            <property name="alignment">
+             <set>Qt::AlignCenter</set>
+            </property>
+           </widget>
+          </item>
+          <item row="0" column="3">
+           <widget class="QLabel" name="label_17">
+            <property name="text">
+             <string>已完成</string>
+            </property>
+            <property name="alignment">
+             <set>Qt::AlignCenter</set>
+            </property>
+           </widget>
+          </item>
+          <item row="0" column="4">
+           <widget class="QLabel" name="label_19">
+            <property name="text">
+             <string>完成任务时长</string>
+            </property>
+            <property name="alignment">
+             <set>Qt::AlignCenter</set>
+            </property>
+           </widget>
+          </item>
+          <item row="0" column="5">
+           <widget class="QLabel" name="label_21">
+            <property name="text">
+             <string>评分</string>
+            </property>
+            <property name="alignment">
+             <set>Qt::AlignCenter</set>
+            </property>
+           </widget>
+          </item>
+          <item row="1" column="0">
+           <widget class="QLabel" name="label_14">
+            <property name="text">
+             <string>0</string>
+            </property>
+            <property name="alignment">
+             <set>Qt::AlignCenter</set>
+            </property>
+           </widget>
+          </item>
+          <item row="1" column="1">
+           <widget class="QLabel" name="label_12">
+            <property name="text">
+             <string>0</string>
+            </property>
+            <property name="alignment">
+             <set>Qt::AlignCenter</set>
+            </property>
+           </widget>
+          </item>
+          <item row="1" column="2">
+           <widget class="QLabel" name="label_16">
+            <property name="text">
+             <string>0</string>
+            </property>
+            <property name="alignment">
+             <set>Qt::AlignCenter</set>
+            </property>
+           </widget>
+          </item>
+          <item row="1" column="3">
+           <widget class="QLabel" name="label_18">
+            <property name="text">
+             <string>0</string>
+            </property>
+            <property name="alignment">
+             <set>Qt::AlignCenter</set>
+            </property>
+           </widget>
+          </item>
+          <item row="1" column="4">
+           <widget class="QLabel" name="label_20">
+            <property name="text">
+             <string>0</string>
+            </property>
+            <property name="alignment">
+             <set>Qt::AlignCenter</set>
+            </property>
+           </widget>
+          </item>
+          <item row="1" column="5">
+           <widget class="QLabel" name="label_22">
+            <property name="text">
+             <string>0</string>
+            </property>
+            <property name="alignment">
+             <set>Qt::AlignCenter</set>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </widget>
+        <widget class="QWidget" name="layoutWidget">
+         <property name="geometry">
+          <rect>
+           <x>20</x>
+           <y>11</y>
+           <width>301</width>
+           <height>41</height>
+          </rect>
+         </property>
+         <layout class="QGridLayout" name="gridLayout_3">
+          <item row="0" column="0">
+           <widget class="QRadioButton" name="radioButton_3">
+            <property name="minimumSize">
+             <size>
+              <width>80</width>
+              <height>20</height>
+             </size>
+            </property>
+            <property name="text">
+             <string>当日</string>
+            </property>
+           </widget>
+          </item>
+          <item row="0" column="1">
+           <widget class="QRadioButton" name="radioButton">
+            <property name="minimumSize">
+             <size>
+              <width>80</width>
+              <height>20</height>
+             </size>
+            </property>
+            <property name="text">
+             <string>本周</string>
+            </property>
+           </widget>
+          </item>
+          <item row="0" column="2">
+           <widget class="QRadioButton" name="radioButton_2">
+            <property name="minimumSize">
+             <size>
+              <width>80</width>
+              <height>20</height>
+             </size>
+            </property>
+            <property name="text">
+             <string>本月</string>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </widget>
+       </widget>
+      </item>
+      <item>
+       <widget class="QWidget" name="widget_Note" native="true">
+        <property name="styleSheet">
+         <string notr="true">#widget_Note
+{
+	background-color:rgba(37, 179, 255, 30);
+}</string>
+        </property>
+       </widget>
+      </item>
+     </layout>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+ <layoutdefault spacing="6" margin="11"/>
+ <resources>
+  <include location="ProjectManage_GUI.qrc"/>
+ </resources>
+ <connections/>
+</ui>

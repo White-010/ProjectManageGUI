@@ -1,0 +1,633 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>TeamEditUI</class>
+ <widget class="DialogBase" name="TeamEditUI">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>362</width>
+    <height>200</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>TeamEditUI</string>
+  </property>
+  <layout class="QGridLayout" name="gridLayout">
+   <property name="leftMargin">
+    <number>0</number>
+   </property>
+   <property name="topMargin">
+    <number>0</number>
+   </property>
+   <property name="rightMargin">
+    <number>0</number>
+   </property>
+   <property name="bottomMargin">
+    <number>0</number>
+   </property>
+   <property name="spacing">
+    <number>0</number>
+   </property>
+   <item row="0" column="0">
+    <widget class="QWidget" name="MainWindow" native="true">
+     <property name="styleSheet">
+      <string notr="true">#MainWindow
+{
+	border-image: url(:/BG/image/BG/BG_Dialog4.png);
+}
+
+QLabel
+{
+	font: 12pt &quot;微软雅黑&quot;;
+	color:white;	
+}
+
+QLineEdit
+{
+	color:white;
+	padding-left:5px;
+	border-image: url(:/Widget/image/Widget/LineEdit4_BG.png);
+	font-size:20px;
+    font-family:Source Han Sans CN;
+    font-weight:bold;
+}
+
+QPushButton
+{
+	border-image: url(:/Widget/image/Widget/Button_BG2.png);
+	color:white;
+}
+
+QPushButton:pressed
+{
+	border-image: url(:/Widget/image/Widget/Button_BG2_Clicked.png);
+	color:white;
+}
+
+QComboBox
+{
+ 	color:rgb(76, 184, 255);
+    font-family:Source Han Sans CN;
+    font-weight:bold;
+	font-size:20px;
+	padding-left:5px;
+	border-image: url(:/Widget/image/Widget/LineEdit4_BG.png);
+}
+
+QComboBox::drop-down 
+{
+	min-width:40px;
+	border-image: url(:/Widget/image/Widget/ComBobox_Down.png);
+}
+
+QComboBox::drop-down:hover 
+{
+	min-width:40px;
+	border-image: url(:/Widget/image/Widget/ComBobox_Down_Hover.png);
+}
+
+QComboBox::drop-down:pressed 
+{
+	min-width:40px;
+	border-image: url(:/Widget/image/Widget/ComBobox_Down__Clicked.png);
+}
+
+QComboBox QAbstractItemView 
+{
+    color:white;
+    outline: 0px solid gray;   /* 选定项的虚框 */
+    background-color:rgba(47, 125, 184, 180);
+    selection-background-color: orange;   /* 整个下拉窗体被选中项的背景色 */
+}
+
+QCheckBox
+{
+	min-height:20px;
+	font-size:20px;
+    font-family:Source Han Sans CN;
+    font-weight:bold;
+    color:rgba(85,150,255,1);
+}
+
+QCheckBox::indicator:unchecked
+{
+	min-height:22px;
+	min-width:22px;
+	border-image: url(:/Widget/image/Widget/CheckBox_uncheck.png);
+}
+
+QCheckBox::indicator:checked
+{
+	min-height:22px;
+	min-width:22px;
+	border-image: url(:/Widget/image/Widget/CheckBox_checked.png);
+}
+
+QRadioButton
+{
+	min-height:20px;
+	font-size:20px;
+    font-family:Source Han Sans CN;
+    font-weight:bold;
+    color:rgba(85,150,255,1);
+}
+
+QRadioButton::indicator:unchecked
+{
+	min-height:22px;
+	min-width:22px;
+	border-image: url(:/Widget/image/Widget/CheckBox_uncheck.png);
+}
+
+QRadioButton::indicator:checked
+{
+	min-height:22px;
+	min-width:22px;
+	border-image: url(:/Widget/image/Widget/CheckBox_checked.png);
+}
+
+QDoubleSpinBox
+{
+	border-image: url(:/Widget/image/Widget/LineEdit4_BG.png);
+    color:white;
+	padding-left:5px;
+}
+
+QDoubleSpinBox::down-button
+{
+	min-width:25px;
+	border-image: url(:/Widget/image/Widget/spinbox_down.png);
+}
+
+QDoubleSpinBox::down-button:hover
+{
+	border-image: url(:/Widget/image/Widget/spinbox_down_clicked.png);
+}
+
+QDoubleSpinBox::down-button:pressed
+{
+	border-image: url(:/Widget/image/Widget/spinbox_down_hover.png);
+}
+
+QDoubleSpinBox::up-button
+{
+	min-width:25px;
+	border-image: url(:/Widget/image/Widget/spinbox_up.png);
+}
+
+QDoubleSpinBox::up-button:hover
+{
+	border-image: url(:/Widget/image/Widget/spinbox_up_hover.png);
+}
+
+QDoubleSpinBox::up-button:pressed
+{
+	border-image: url(:/Widget/image/Widget/spinbox_up_clicked.png);
+}
+
+QDateTimeEdit
+{
+	border-image: url(:/Widget/image/Widget/LineEdit4_BG.png);
+    color:white;
+	padding-left:5px;
+}
+
+QDateTimeEdit::down-button
+{
+	min-width:25px;
+	border-image: url(:/Widget/image/Widget/spinbox_down.png);
+}
+
+QDateTimeEdit::down-button:hover
+{
+	border-image: url(:/Widget/image/Widget/spinbox_down_clicked.png);
+}
+
+QDateTimeEdit::down-button:pressed
+{
+	border-image: url(:/Widget/image/Widget/spinbox_down_hover.png);
+}
+
+QDateTimeEdit::up-button
+{
+	min-width:25px;
+	border-image: url(:/Widget/image/Widget/spinbox_up.png);
+}
+
+QDateTimeEdit::up-button:hover
+{
+	border-image: url(:/Widget/image/Widget/spinbox_up_hover.png);
+}
+
+QDateTimeEdit::up-button:pressed
+{
+	border-image: url(:/Widget/image/Widget/spinbox_up_clicked.png);
+}
+
+QGroupBox
+{
+	font: 75 10pt &quot;微软雅黑&quot;;
+	border:none;
+	color:white;
+}
+
+QTextEdit
+{
+	color:white;
+	padding-left:5px;
+	border:2px solid rgb(101, 189, 255);
+	background:transparent;
+	font-size:20px;
+    font-family:Source Han Sans CN;
+    font-weight:bold;
+}
+
+QTableWidget
+{
+    color: white;
+	font: 10pt &quot;微软雅黑&quot;;
+	background-color:rgba(54,139,248,5);
+	border-radius:5px;
+	selection-background-color:lightblue;
+	    /* 设置表格行之间的颜色交替 */  
+    alternate-background-color: lightgray; /* Qt 5.12 及以上版本支持 */  
+	outline: none
+}
+
+QTableView::Item
+{
+	font: 10pt &quot;微软雅黑&quot;;
+	background-color:rgba(54,139,248,20);
+	border-radius:2px;
+	border-bottom:1px solid rgba(54,139,248,40);
+	outline: none;
+}
+
+QTableView::Item:Selected
+{
+	color: white;
+	alternate-background-color:rgba(54,139,248,50);
+	background-color:rgba(54,139,248,50);
+	outline: none;
+}
+
+QTableView::item:alternate 
+{ 
+	background-color: rgb(255,0,0,255);
+}
+
+QTableView QTableCornerButton::section 
+{
+      background: rgb(0, 170, 255,30);
+      border: none;
+}
+
+QHeaderView
+{
+	height:30px;
+	gridline-color:rgb(55, 173, 255,190);
+	background-color:rgb(54,139,248,84);
+	border-top-left-radius:5px;
+	border-top-right-radius:5px;
+}
+
+QHeaderView::section 
+{
+	color: white;
+	height:30px;
+	gridline-color:transparent;
+	background:transparent;
+}
+
+QScrollBar:vertical
+{   
+	max-width:5px;
+	background-color: rgba(54,139,248,100);
+
+}
+QScrollBar::handle:vertical
+{
+	width:5px;  
+    max-width:5px;
+	background-color: rgb(45, 120, 211);
+	border-radius:2px;
+}
+
+QScrollBar::add-line:vertical  
+{
+  	width:5px;height:5px;   
+	background:transparent;
+	border-radius:2px;
+}
+QScrollBar::sub-line:vertical   
+{
+    width:5px;height:5px;   
+	background:transparent;
+	border-radius:2px;
+}
+QScrollBar::add-page:vertical,QScrollBar::sub-page:vertical   
+{
+	background-color: rgb(255, 255, 255,0);
+}
+
+QScrollBar:horizontal
+{   
+	max-height:5px;
+	background-color: rgba(54,139,248,100);
+
+}
+QScrollBar::handle:horizontal
+{
+	height:5px;  
+    max-height:5px;
+	background-color: rgb(45, 120, 211);
+	border-radius:2px;
+}
+
+QScrollBar::add-line:horizontal  
+{
+  	width:5px;height:5px;   
+	background:transparent;
+	border-radius:2px;
+}
+QScrollBar::sub-line:horizontal   
+{
+    width:5px;height:5px;   
+	background:transparent;
+	border-radius:2px;
+}
+QScrollBar::add-page:horizontal,QScrollBar::sub-page:horizontal   
+{
+	background-color: rgb(255, 255, 255,0);
+}
+
+QTreeWidget
+{
+	background-color:rgba(105, 178, 255, 20);
+	font-size:15px;
+	color:white;
+}
+
+QTreeWidget::item
+{
+    margin:3px;
+    background: rgba(105, 178, 255,50);
+    background-clip: margin;
+}
+QTreeView::item:hover
+{
+   background: rgba(105, 178, 255,100);
+}
+
+QTreeView::item:selected:active
+{
+   background: rgba(105, 178, 255,150);
+}
+
+QTreeView::item:selected:!active 
+{
+   background: rgba(105, 178, 255,50);
+}
+
+
+QMenu 
+{
+	background-color:rgb(89,87,87); /*整个背景*/
+	/*border: 3px solid rgb(235,110,36);/*整个菜单边缘 */
+}
+
+QMenu::item 
+{
+	font-size: 10pt;
+	color: rgb(225,225,225);  			/*字体颜色*/
+	/*border: 3px solid rgb(60,60,60);  /*item选框*/
+	/*padding:16px 16px; 				/*设置菜单项文字上下和左右的内边距，效果就是菜单中的条目左右上下有了间隔*/
+	margin:4px 12px 4px 12px;			/*设置菜单项的外边距*/
+	background-color:transparent;
+}
+
+QMenu::item:selected
+{
+	color:rgb(235,110,36);/*选中的样式*/
+}
+
+/*菜单项按下效果*/
+QMenu::item:pressed 
+{
+	/*border: 1px solid rgb(60,60,61);*/
+	color: rgb(220,80,6);
+}
+</string>
+     </property>
+     <widget class="QLabel" name="label_5">
+      <property name="geometry">
+       <rect>
+        <x>20</x>
+        <y>50</y>
+        <width>81</width>
+        <height>31</height>
+       </rect>
+      </property>
+      <property name="minimumSize">
+       <size>
+        <width>70</width>
+        <height>0</height>
+       </size>
+      </property>
+      <property name="text">
+       <string>团队名称</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="lb_TeamName">
+      <property name="geometry">
+       <rect>
+        <x>280</x>
+        <y>50</y>
+        <width>81</width>
+        <height>31</height>
+       </rect>
+      </property>
+      <property name="minimumSize">
+       <size>
+        <width>50</width>
+        <height>0</height>
+       </size>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">color:red;</string>
+      </property>
+      <property name="text">
+       <string>请输入！</string>
+      </property>
+     </widget>
+     <widget class="QLineEdit" name="le_TeamDescription">
+      <property name="geometry">
+       <rect>
+        <x>110</x>
+        <y>100</y>
+        <width>151</width>
+        <height>31</height>
+       </rect>
+      </property>
+      <property name="minimumSize">
+       <size>
+        <width>150</width>
+        <height>0</height>
+       </size>
+      </property>
+      <property name="echoMode">
+       <enum>QLineEdit::Normal</enum>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="btn_Save">
+      <property name="geometry">
+       <rect>
+        <x>140</x>
+        <y>150</y>
+        <width>93</width>
+        <height>41</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>保存</string>
+      </property>
+     </widget>
+     <widget class="QLineEdit" name="le_TeamName">
+      <property name="geometry">
+       <rect>
+        <x>110</x>
+        <y>50</y>
+        <width>151</width>
+        <height>31</height>
+       </rect>
+      </property>
+      <property name="minimumSize">
+       <size>
+        <width>150</width>
+        <height>0</height>
+       </size>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_6">
+      <property name="geometry">
+       <rect>
+        <x>20</x>
+        <y>100</y>
+        <width>91</width>
+        <height>31</height>
+       </rect>
+      </property>
+      <property name="minimumSize">
+       <size>
+        <width>70</width>
+        <height>0</height>
+       </size>
+      </property>
+      <property name="text">
+       <string>团队描述</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="lb_TeamDescription">
+      <property name="geometry">
+       <rect>
+        <x>280</x>
+        <y>100</y>
+        <width>71</width>
+        <height>31</height>
+       </rect>
+      </property>
+      <property name="minimumSize">
+       <size>
+        <width>50</width>
+        <height>0</height>
+       </size>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">color:red;</string>
+      </property>
+      <property name="text">
+       <string>请输入！</string>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="btn_Close">
+      <property name="geometry">
+       <rect>
+        <x>320</x>
+        <y>10</y>
+        <width>30</width>
+        <height>30</height>
+       </rect>
+      </property>
+      <property name="minimumSize">
+       <size>
+        <width>30</width>
+        <height>30</height>
+       </size>
+      </property>
+      <property name="maximumSize">
+       <size>
+        <width>30</width>
+        <height>30</height>
+       </size>
+      </property>
+      <property name="focusPolicy">
+       <enum>Qt::NoFocus</enum>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">QPushButton
+{
+	border-image: url(:/Widget/image/Widget/Button_Close.png);
+}
+
+QPushButton:hover
+{
+	border-image: url(:/Widget/image/Widget/Button_Close_hover.png);
+}
+
+QPushButton:pressed
+{
+	border-image: url(:/Widget/image/Widget/Button_Close_Clicked.png);
+}</string>
+      </property>
+      <property name="text">
+       <string/>
+      </property>
+     </widget>
+     <widget class="QLabel" name="lb_Title">
+      <property name="geometry">
+       <rect>
+        <x>20</x>
+        <y>10</y>
+        <width>291</width>
+        <height>31</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">font: 17pt &quot;Adobe Arabic&quot;;</string>
+      </property>
+      <property name="text">
+       <string>团队编辑</string>
+      </property>
+      <property name="alignment">
+       <set>Qt::AlignCenter</set>
+      </property>
+     </widget>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+ <layoutdefault spacing="6" margin="11"/>
+ <customwidgets>
+  <customwidget>
+   <class>DialogBase</class>
+   <extends>QWidget</extends>
+   <header>dialogbase.h</header>
+   <container>1</container>
+  </customwidget>
+ </customwidgets>
+ <resources>
+  <include location="ProjectManage_GUI.qrc"/>
+ </resources>
+ <connections/>
+</ui>
